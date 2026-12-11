@@ -11,6 +11,9 @@ class ProductBase(BaseModel):
 class ProductCreate(ProductBase):
     pass
 
+class ProductUpdate(ProductBase):
+    pass
+
 class ProductRead(ProductBase):
     id: int
     created_at: datetime

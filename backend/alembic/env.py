@@ -12,7 +12,8 @@ from app.database import Base
 from app.config import settings
 from app.models.user import User        # <-- User eklendi
 from app.models.product import Product  # <-- Product eklendi
-
+from app.models.customer import Customer
+from app.models.order import Order, OrderItem
 # Alembic Config nesnesi
 config = context.config
 
