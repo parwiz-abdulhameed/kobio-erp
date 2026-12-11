@@ -64,7 +64,7 @@ Unlike traditional ERP applications, Kobio focuses on a modern user experience, 
 
 ## 📸 Screenshots
 
-The following screenshots demonstrate the main modules and interface of Kobio ERP. *(Ensure you create a `docs` folder in the root directory and place your images there).*
+The following screenshots demonstrate the main modules and interface of Kobio ERP.
 
 | Login Screen | Dashboard |
 |:---:|:---:|
