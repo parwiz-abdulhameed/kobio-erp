@@ -1,165 +1,227 @@
 <div align="center">
-  <img src="docs/logo.png" alt="Kobio ERP Logo" width="120" height="120" style="border-radius: 24px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);"/>
-  <h1>Kobio ERP</h1>
-  <p><strong>The Ultimate Modern, Full-Stack ERP Solution for SMEs</strong></p>
-
-  [![Status](https://img.shields.io/badge/Status-Production%20Ready-success)]()
-  [![License](https://img.shields.io/badge/License-MIT-blue.svg)]()
-  [![Docker](https://img.shields.io/badge/Docker-Supported-2496ED?logo=docker&logoColor=white)]()
+  <img src="docs/logo.png" alt="Kobio ERP Logo" width="120" style="border-radius: 20px;"/>
   
+  <h1>Kobio ERP</h1>
+
+  <p><strong>A Modern, Full-Stack Enterprise Resource Planning Solution for Small and Medium-Sized Businesses</strong></p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Status-Production%20Ready-success" alt="Status" />
+    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License" />
+    <img src="https://img.shields.io/badge/Docker-Supported-2496ED?logo=docker&logoColor=white" alt="Docker" />
+  </p>
+
   <p>
     <img src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white" alt="Python" />
     <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI" />
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  </p>
+
+  <p>
+    A powerful and customizable ERP platform combining inventory management, sales, customer relationships, analytics, and business operations in one place.
   </p>
 </div>
 
 ---
 
-## 📖 Table of Contents
-- [About The Project](#-about-the-project)
+## 📑 Table of Contents
+
+- [About the Project](#-about-the-project)
 - [Screenshots](#-screenshots)
-- [Deep Dive: Core Features & Capabilities](#-deep-dive-core-features--capabilities)
-- [Deep Dive: Customization & UX](#-deep-dive-customization--ux)
-- [Tech Stack & Architecture](#-tech-stack--architecture)
-- [Getting Started (Docker)](#-getting-started-docker)
-- [Step-by-Step User Guide](#-step-by-step-user-guide)
+- [Features](#-features)
+- [Customization and User Experience](#-customization-and-user-experience)
+- [Technology Stack](#-technology-stack)
+- [Architecture](#-architecture)
+- [Getting Started](#-getting-started)
+- [Project Structure](#-project-structure)
 - [License](#-license)
 
 ---
 
-## 🎯 About The Project
+## 🎯 About the Project
 
-**Kobio** is a comprehensive, high-performance Enterprise Resource Planning (ERP) system designed specifically for small and medium-sized enterprises (SMEs). 
+**Kobio ERP** is a modern, full-stack Enterprise Resource Planning (ERP) application designed to simplify and centralize business operations for small and medium-sized enterprises (SMEs).
 
-Unlike traditional, clunky ERP systems that feel like they are stuck in the 2000s, Kobio focuses heavily on **User Experience (UX) and Data Integrity**. It features a stunning **Glassmorphism UI**, fluid Framer Motion animations, a fully asynchronous backend for lightning-fast performance, and a highly customizable interface. Businesses can completely brand the software as their own by changing the application name, uploading a custom logo, and setting dynamic backgrounds (images or videos).
+The platform provides an integrated environment for managing products, inventory, sales, orders, customers, and business analytics.
+
+Unlike traditional ERP applications, Kobio focuses on a modern user experience, performance, data integrity, and flexibility.
+
+### Key Highlights
+
+- Modern Glassmorphism user interface.
+- Fully asynchronous backend architecture.
+- Real-time business analytics and dashboard.
+- Integrated inventory and sales management.
+- Secure JWT-based authentication.
+- Customizable application branding and appearance.
+- Responsive interface with smooth animations.
+- Docker-based deployment.
 
 ---
 
 ## 📸 Screenshots
 
-*(Note: Ensure you create a `docs/` folder in your root directory and place your screenshots there with these exact names)*
+The following screenshots demonstrate the main modules and interface of Kobio ERP. *(Ensure you create a `docs` folder in the root directory and place your images there).*
 
-| Login Screen | Live Dashboard |
-| :---: | :---: |
+| Login Screen | Dashboard |
+|:---:|:---:|
 | ![Login](docs/login.png) | ![Dashboard](docs/dashboard.png) |
-| *Glassmorphism UI with custom video background.* | *Real-time KPI cards and Recharts revenue graph.* |
+| *Customizable login interface with dynamic backgrounds.* | *Business overview with KPIs and revenue analytics.* |
 
 | Inventory Management | Sales & Orders |
-| :---: | :---: |
+|:---:|:---:|
 | ![Inventory](docs/inventory.png) | ![Sales](docs/sales.png) |
-| *Full CRUD, stock alerts, and smart search.* | *Cart system with auto-stock deduction.* |
+| *Product management, stock monitoring, and search.* | *Order creation and automated inventory updates.* |
 
-| Customers (CRM) | Branding & Customization |
-| :---: | :---: |
+| Customer Management | Settings & Customization |
+|:---:|:---:|
 | ![Customers](docs/customers.png) | ![Settings](docs/settings.png) |
-| *Manage client relationships and details.* | *Change app name, logo, and dynamic backgrounds.* |
+| *Customer information and relationship management.* | *Application branding and appearance customization.* |
 
 ---
 
-## ✨ Deep Dive: Core Features & Capabilities
+## ✨ Features
 
-Here is exactly what the system can do, down to the smallest detail:
+### 1. Authentication and Security
+- **JWT Authentication:** Secure token-based authentication.
+- **Password Hashing:** Passwords are protected using bcrypt.
+- **Protected Routes:** Restricts access to authenticated users.
+- **API Authorization:** Automatically attaches authentication tokens to API requests.
+- **Secure Password Management:** Supports password changes with current-password verification.
 
-### 🔐 1. Authentication & Security
-- **JWT (JSON Web Tokens):** Secure, stateless session management.
-- **Bcrypt Password Hashing:** Passwords are deeply encrypted before touching the database.
-- **Protected Routes:** Users cannot access the Dashboard or APIs without a valid token.
-- **Axios/Fetch Interceptors:** The frontend automatically attaches the Bearer token to every API request.
+### 2. Dashboard and Analytics
+- **Business KPIs:** Displays total revenue, active orders, products in stock, and active customers.
+- **Revenue Analytics:** Interactive monthly revenue visualization using Recharts.
+- **Dynamic Statistics:** Dashboard information is calculated using database queries.
+- **Visual Interface:** Transparent cards and charts with Glassmorphism styling.
 
-### 📊 2. Live Dashboard (Overview)
-- **Real-Time KPIs:** Displays Total Revenue, Active Orders, Products in Stock, and Active Customers. Calculated dynamically from the database using SQLAlchemy aggregate functions.
-- **Interactive Charts:** Built with `Recharts`, the Area Chart visualizes monthly revenue.
-- **Glassmorphism Design:** Cards and charts have a transparent, blurred background (`backdrop-blur`), allowing the custom video/image background to shine through.
+### 3. Inventory Management
+- **Product CRUD:** Create, view, update, and delete products.
+- **SKU Validation:** Prevents duplicate product identifiers.
+- **Stock Monitoring:** Visual indicators highlight inventory levels.
+- **Stock Alerts:** Identifies products with critically low stock.
+- **Smart Search:** Search products by name or SKU.
+- **Data Integrity:** Prevents deleting products referenced by previous orders (Foreign Key Constraint).
 
-### 📦 3. Inventory Management (Products)
-- **Full CRUD (Create, Read, Update, Delete):** Add new products, edit existing ones, or remove them.
-- **Smart SKU Validation:** The backend ensures no two products have the same SKU.
-- **Visual Stock Alerts:** Stock quantities are color-coded. Green for healthy stock (>5), Red for critical stock.
-- **Data Integrity Protection (Foreign Key Constraint):** **You cannot delete a product if it has been used in a past order.** The system will throw a custom error: *"This product was used in past orders and cannot be deleted!"* This prevents accounting disasters.
-- **Debounced Global Search:** Type in the search bar to instantly filter by Product Name or SKU.
+### 4. Sales and Order Management
+- **Interactive Shopping Cart:** Add multiple products to a single order.
+- **Quantity Management:** Increase or decrease product quantities.
+- **Automatic Calculations:** Updates order totals dynamically.
+- **Automatic Stock Deduction:** Updates inventory after successful sales.
+- **Order History:** Displays order numbers, customers, dates, and total amounts.
+- **Invoice Details Modal:** Provides detailed order information, including purchased products, quantities, and unit prices.
 
-### 🛒 4. Sales & Orders (The Heart of the ERP)
-- **Interactive Cart System:** Select a customer from a dropdown, add multiple products, adjust quantities with `+` and `-` buttons, and see the total price calculate in real-time.
-- **Automated Stock Deduction:** The moment a sale is completed, the backend automatically reduces the `stock_quantity` of the purchased products.
-- **Order History:** A clean table showing Order ID, Customer, Date, and Total Amount.
-- **Detailed Invoice Modal:** Click on any order ID (e.g., `#0001`) to open a beautiful receipt modal showing the exact items purchased, unit prices, quantities, and customer details.
-
-### 👥 5. Customers (CRM)
-- **Contact Directory:** Manage names, emails, phone numbers, and company names.
-- **Full CRUD:** Add, edit, and delete customers.
-- **Smart Search:** Instantly search by name, email, or company.
-
----
-
-## 🎨 Deep Dive: Customization & UX
-
-This is where Kobio truly shines. It is built to feel like a premium SaaS product.
-
-### 🌟 1. Branding & Appearance (Settings)
-- **Application Name:** Change "Kobio ERP" to your company name. The sidebar and login screen update instantly.
-- **Custom Logo Upload:** Upload a custom logo (Base64 encoded). If no logo is uploaded, the system intelligently defaults to the **first letter of your App Name** inside a colored gradient box.
-- **Dynamic Backgrounds:**
-  - **Image Upload:** Upload a custom background image (Max 2MB for performance).
-  - **Video URL:** Paste a direct `.mp4` link. The video loops infinitely in the background of the **entire application**, including the Login screen.
-  - **Overlay Engine:** An automatic dark overlay with slight blur is applied over the background so text remains readable.
-
-### 🔍 2. Global Smart Search Bar
-- Located in the top header. 
-- Search across the entire application simultaneously.
-- **Products:** Type "Mac" to find MacBooks.
-- **Customers:** Type "Ahmet" to find a customer.
-- **Orders:** Type `#0001` or `1` to find a specific invoice.
-- **Auto-Navigation:** If you are on the Dashboard and search for a product, it automatically navigates you to the Inventory page to show the result.
-
-### 🔔 3. Notification System
-- **Persistent Bell Icon:** Tracks your recent activities (Product Added, Customer Deleted, Sale Completed).
-- **Unread Badge:** Shows a red dot with the exact number of unread notifications.
-- **Notification Dropdown:** Hover or click the bell to see a list of recent events.
-- **Control:** Mark all as read, delete individual notifications, or clear all.
-- **Persistence:** Notifications are saved in `localStorage` via Zustand; they don't disappear when you refresh the page.
-- **Toast Alerts:** Every action triggers a beautiful, animated toast notification (powered by `Sonner`) in the top right corner (Green for success, Red for errors).
-
-### 🔐 4. Profile & Security Settings
-- **Update Profile:** Change your full name and email address.
-- **Change Password:** Securely update your password by providing your old password.
-- **Toggle Notifications:** Enable/disable email notifications with a smooth toggle switch.
+### 5. Customer Relationship Management (CRM)
+- **Customer Directory:** Manage customer names, emails, phone numbers, and company information.
+- **Customer CRUD:** Create, edit, view, and delete customer records.
+- **Smart Search:** Find customers using names, email addresses, or company names.
+- **Integrated Sales:** Associate customers with their orders.
 
 ---
 
-## 🧱 Tech Stack & Architecture
+## 🎨 Customization and User Experience
 
-### **Backend (API & Database)**
-- **Framework:** Python 3.11 + **FastAPI** (Fully Async).
-- **Database:** **PostgreSQL 16** (Relational database).
-- **ORM:** **SQLAlchemy 2.0** (Async engine).
-- **Migrations:** **Alembic** (For version-controlling the database schema).
-- **Validation:** **Pydantic v2** (Strict data validation).
-- **Security:** `python-jose` (JWT), `passlib[bcrypt]` (Hashing), `email-validator`.
+Kobio ERP is designed to provide a flexible and personalized user experience.
 
-### **Frontend (User Interface)**
-- **Core:** **React 19** + **TypeScript** + **Vite**.
-- **Styling:** **Tailwind CSS v4** (Utility-first CSS).
-- **State Management:** **Zustand** (Lightweight global state for Auth, Notifications, Search, and Settings).
-- **Data Fetching:** **TanStack Query (React Query)** (Handles API caching, loading states, and background refetching).
-- **Animations:** **Framer Motion** (Smooth page transitions, modal popups, and sidebar active states).
-- **Charts:** **Recharts** (Responsive SVG charts).
-- **Icons:** **Lucide React**.
-- **UI Effects:** Glassmorphism (`backdrop-blur-md`, transparent backgrounds), fully responsive design.
+### Application Branding
+- **Custom Application Name:** Replace the default application name with your business name.
+- **Custom Logo:** Upload your own application logo (Base64).
+- **Automatic Logo Fallback:** Displays the first letter of the application name when no logo is uploaded.
 
-### **DevOps**
-- **Docker & Docker Compose:** The entire stack is containerized. You don't need to install Python or Node.js locally to run this.
+### Dynamic Backgrounds
+- **Image Backgrounds:** Upload custom background images (Max 2MB for performance).
+- **Video Backgrounds:** Use direct MP4 URLs for animated backgrounds.
+- **Global Appearance:** Background customization applies to the login screen and the entire application interface.
+- **Visual Overlay:** Dark overlays and blur effects maintain text readability over busy backgrounds.
+
+### Global Search
+Search across different application modules from a single search bar.
+- **Products:** Search by product name or SKU.
+- **Customers:** Search by customer name or email.
+- **Orders:** Find orders using their ID (e.g., `#0001`).
+- **Smart Navigation:** Automatically redirects users to the relevant module upon selection.
+
+### Notification System
+- Persistent notification center (stored in localStorage via Zustand).
+- Unread notification counter badge.
+- Activity notifications for important operations (Add, Edit, Delete, Sale).
+- Mark notifications as read.
+- Delete individual notifications or clear all.
+- Animated success and error messages using Sonner toasts.
+
+### Profile and Account Settings
+- Update personal information (Name, Email).
+- Change account password.
+- Manage notification preferences.
+- Customize application appearance.
 
 ---
 
-## 🚀 Getting Started (Docker)
+## 🧱 Technology Stack
 
-The easiest way to run the whole system.
+### Backend
+| Technology | Purpose |
+|---|---|
+| Python 3.11 | Programming language |
+| FastAPI | Backend API framework |
+| PostgreSQL 16 | Relational database |
+| SQLAlchemy 2.0 | Asynchronous ORM |
+| Alembic | Database migrations |
+| Pydantic v2 | Data validation |
+| Python-JOSE | JWT authentication |
+| Passlib / Bcrypt | Password hashing |
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/parwiz-abdulhameed/kobio-erp.git
-   cd kobio-erp
+### Frontend
+| Technology | Purpose |
+|---|---|
+| React 19 | UI library |
+| TypeScript | Type-safe development |
+| Vite | Development and build tooling |
+| Tailwind CSS v4 | UI styling |
+| Zustand | Global state management (Auth, Notifications, Settings) |
+| TanStack Query | Server-state management and caching |
+| Framer Motion | Animations and transitions |
+| Recharts | Data visualization |
+| Lucide React | Icon library |
+| Sonner | Toast notifications |
+
+### DevOps and Infrastructure
+- Docker
+- Docker Compose
+- PostgreSQL
+- Containerized application services
+
+---
+
+## 🏗️ Architecture
+
+Kobio ERP follows a modern client-server architecture.
+
+```text
+                ┌─────────────────────────┐
+                │       React 19          │
+                │   TypeScript + Vite     │
+                └────────────┬────────────┘
+                             │
+                             │ HTTP / REST API
+                             │ JWT Authentication
+                             ▼
+                ┌─────────────────────────┐
+                │        FastAPI          │
+                │     Backend Services    │
+                └────────────┬────────────┘
+                             │
+                             ▼
+                ┌─────────────────────────┐
+                │     SQLAlchemy 2.0      │
+                │      Async ORM          │
+                └────────────┬────────────┘
+                             │
+                             ▼
+                ┌─────────────────────────┐
+                │      PostgreSQL 16      │
+                │      Database           │
+                └─────────────────────────┘
