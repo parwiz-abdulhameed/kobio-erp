@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/logo.png" alt="Kobio ERP Logo" width="120" style="border-radius: 20px;"/>
+  <img src="docs/logo.jpeg" alt="Kobio ERP Logo" width="120" style="border-radius: 20px;"/>
   
   <h1>Kobio ERP</h1>
 
