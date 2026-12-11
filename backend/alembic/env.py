@@ -10,7 +10,8 @@ from alembic import context
 # Bizim modellerimiz ve ayarlarımız
 from app.database import Base
 from app.config import settings
-from app.models.user import User  # İleride yeni modeller ekledikçe buraya ekleyeceğiz
+from app.models.user import User        # <-- User eklendi
+from app.models.product import Product  # <-- Product eklendi
 
 # Alembic Config nesnesi
 config = context.config
