@@ -34,10 +34,10 @@
 - [Features](#-features)
 - [Customization and User Experience](#-customization-and-user-experience)
 - [Technology Stack](#-technology-stack)
-- [Architecture](#-architecture)
-- [Getting Started](#-getting-started)
+- [Getting Started (How to Run)](#-getting-started-how-to-run)
 - [Project Structure](#-project-structure)
 - [License](#-license)
+- [Developer](#-developer)
 
 ---
 
@@ -196,32 +196,17 @@ Search across different application modules from a single search bar.
 
 ---
 
-## 🏗️ Architecture
+## 🚀 Getting Started (How to Run)
 
-Kobio ERP follows a modern client-server architecture.
+The easiest and most reliable way to run the entire Kobio ERP stack is using **Docker**. You do not need to install Python or Node.js on your computer.
 
-```text
-                ┌─────────────────────────┐
-                │       React 19          │
-                │   TypeScript + Vite     │
-                └────────────┬────────────┘
-                             │
-                             │ HTTP / REST API
-                             │ JWT Authentication
-                             ▼
-                ┌─────────────────────────┐
-                │        FastAPI          │
-                │     Backend Services    │
-                └────────────┬────────────┘
-                             │
-                             ▼
-                ┌─────────────────────────┐
-                │     SQLAlchemy 2.0      │
-                │      Async ORM          │
-                └────────────┬────────────┘
-                             │
-                             ▼
-                ┌─────────────────────────┐
-                │      PostgreSQL 16      │
-                │      Database           │
-                └─────────────────────────┘
+### Prerequisites
+Make sure you have the following installed:
+- [Git](https://git-scm.com/)
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Must be running in the background)
+
+### Step 1: Clone the Repository
+Open your terminal and clone the project:
+```bash
+git clone https://github.com/parwiz-abdulhameed/kobio-erp.git
+cd kobio-erp
