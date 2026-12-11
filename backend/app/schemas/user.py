@@ -1,16 +1,20 @@
 from datetime import datetime
-
 from pydantic import BaseModel, ConfigDict, EmailStr
-
 
 class UserBase(BaseModel):
     email: EmailStr
     full_name: str | None = None
 
-
 class UserCreate(UserBase):
     password: str
 
+class UserUpdate(BaseModel):
+    full_name: str | None = None
+    email: EmailStr | None = None
+
+class PasswordUpdate(BaseModel):
+    old_password: str
+    new_password: str
 
 class UserRead(UserBase):
     id: int
@@ -20,11 +24,9 @@ class UserRead(UserBase):
 
     model_config = ConfigDict(from_attributes=True)
 
-
 class UserLogin(BaseModel):
     email: EmailStr
     password: str
-
 
 class Token(BaseModel):
     access_token: str

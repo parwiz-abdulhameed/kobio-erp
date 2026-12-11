@@ -1,46 +1,33 @@
 # Kobio ERP
 
-> A modern, fast and elegant ERP solution built for small and medium-sized businesses.
+> A modern, full-stack ERP solution for SMEs, built with FastAPI, React, and PostgreSQL.
 
-![status](https://img.shields.io/badge/status-in%20development-yellow)
-![python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![status](https://img.shields.io/badge/status-completed-success)
+![python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![fastapi](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![react](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![typescript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
+![postgresql](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
 ![docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 ## 🎯 What is Kobio?
 
-Kobio is a modern ERP system that lets small and medium-sized businesses
-manage their daily operations from a single dashboard.
+Kobio is a comprehensive ERP system designed to help small and medium businesses manage their operations efficiently. It features a modern, animated dark-mode UI, role-based access, and a high-performance async backend.
 
-It brings inventory, sales, CRM and finance modules together
-in one clean, unified interface.
+## ✨ Features
 
-## ✨ Features (Roadmap)
+- **Dashboard:** Live KPI cards and interactive revenue charts (Recharts).
+- **Inventory Management:** Full CRUD operations, stock tracking, and foreign key protection.
+- **CRM:** Customer and contact management.
+- **Sales & Orders:** Create orders, calculate totals, and automatically deduct stock from inventory.
+- **Auth:** Secure JWT-based authentication with bcrypt password hashing.
 
-- [x] Project skeleton
-- [ ] Authentication (JWT + RBAC)
-- [ ] Dashboard (KPIs + charts)
-- [ ] Product & Inventory management
-- [ ] Sales & Order management
-- [ ] CRM (customer / supplier) management
-- [ ] Finance & reporting
-- [ ] One-command setup with Docker
-- [ ] CI/CD (GitHub Actions)
+## 🚀 Quick Start (Docker)
 
-## 🧱 Tech Stack
+The easiest way to run Kobio is using Docker. You need Docker and Docker Compose installed.
 
-| Layer | Technologies |
-|---|---|
-| **Backend** | Python 3.12, FastAPI, SQLAlchemy 2.0 (async), PostgreSQL, Alembic, Pydantic v2 |
-| **Frontend** | React 19, TypeScript, Vite, Tailwind CSS v4, shadcn/ui, Framer Motion, Recharts, TanStack Query, Zustand |
-| **DevOps** | Docker, Docker Compose, GitHub Actions |
-
-## 🚀 Getting Started
-
-> Under development. Soon you will be able to run the whole stack with a single command:
-
-```bash
-docker compose up --build
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/parwiz-abdulhameed/kobio-erp.git
+   cd kobio-erp
