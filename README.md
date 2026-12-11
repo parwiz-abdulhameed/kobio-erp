@@ -27,7 +27,7 @@
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
 - [About the Project](#-about-the-project)
 - [Screenshots](#-screenshots)
@@ -41,7 +41,7 @@
 
 ---
 
-## 🎯 About the Project
+##  About the Project
 
 **Kobio ERP** is a modern, full-stack Enterprise Resource Planning (ERP) application designed to simplify and centralize business operations for small and medium-sized enterprises (SMEs).
 
@@ -62,7 +62,7 @@ Unlike traditional ERP applications, Kobio focuses on a modern user experience, 
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 The following screenshots demonstrate the main modules and interface of Kobio ERP.
 
@@ -83,7 +83,7 @@ The following screenshots demonstrate the main modules and interface of Kobio ER
 
 ---
 
-## ✨ Features
+##  Features
 
 ### 1. Authentication and Security
 - **JWT Authentication:** Secure token-based authentication.
@@ -122,7 +122,7 @@ The following screenshots demonstrate the main modules and interface of Kobio ER
 
 ---
 
-## 🎨 Customization and User Experience
+##  Customization and User Experience
 
 Kobio ERP is designed to provide a flexible and personalized user experience.
 
@@ -160,7 +160,7 @@ Search across different application modules from a single search bar.
 
 ---
 
-## 🧱 Technology Stack
+##  Technology Stack
 
 ### Backend
 | Technology | Purpose |
@@ -196,7 +196,7 @@ Search across different application modules from a single search bar.
 
 ---
 
-## 🚀 Getting Started (How to Run)
+##  Getting Started (How to Run)
 
 The easiest and most reliable way to run the entire Kobio ERP stack is using **Docker**. You do not need to install Python or Node.js on your computer.
 
