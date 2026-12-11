@@ -1,6 +1,6 @@
-<div align="center">
+ <div align="center">
   <img src="docs/logo.jpeg" alt="Kobio ERP Logo" width="120" style="border-radius: 20px;"/>
-  
+
   <h1>Kobio ERP</h1>
 
   <p><strong>A Modern, Full-Stack Enterprise Resource Planning Solution for Small and Medium-Sized Businesses</strong></p>
@@ -27,7 +27,7 @@
 
 ---
 
-##  Table of Contents
+## 📋 Table of Contents
 
 - [About the Project](#-about-the-project)
 - [Screenshots](#-screenshots)
@@ -41,7 +41,7 @@
 
 ---
 
-##  About the Project
+## 📌 About the Project
 
 **Kobio ERP** is a modern, full-stack Enterprise Resource Planning (ERP) application designed to simplify and centralize business operations for small and medium-sized enterprises (SMEs).
 
@@ -62,7 +62,7 @@ Unlike traditional ERP applications, Kobio focuses on a modern user experience, 
 
 ---
 
-##  Screenshots
+## 📸 Screenshots
 
 The following screenshots demonstrate the main modules and interface of Kobio ERP.
 
@@ -83,7 +83,7 @@ The following screenshots demonstrate the main modules and interface of Kobio ER
 
 ---
 
-##  Features
+## 🚀 Features
 
 ### 1. Authentication and Security
 - **JWT Authentication:** Secure token-based authentication.
@@ -122,7 +122,7 @@ The following screenshots demonstrate the main modules and interface of Kobio ER
 
 ---
 
-##  Customization and User Experience
+## 🎨 Customization and User Experience
 
 Kobio ERP is designed to provide a flexible and personalized user experience.
 
@@ -160,9 +160,10 @@ Search across different application modules from a single search bar.
 
 ---
 
-##  Technology Stack
+## 🛠️ Technology Stack
 
 ### Backend
+
 | Technology | Purpose |
 |---|---|
 | Python 3.11 | Programming language |
@@ -175,6 +176,7 @@ Search across different application modules from a single search bar.
 | Passlib / Bcrypt | Password hashing |
 
 ### Frontend
+
 | Technology | Purpose |
 |---|---|
 | React 19 | UI library |
@@ -196,17 +198,116 @@ Search across different application modules from a single search bar.
 
 ---
 
-##  Getting Started (How to Run)
+## 🚀 Getting Started (How to Run)
 
 The easiest and most reliable way to run the entire Kobio ERP stack is using **Docker**. You do not need to install Python or Node.js on your computer.
 
 ### Prerequisites
+
 Make sure you have the following installed:
 - [Git](https://git-scm.com/)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Must be running in the background)
 
 ### Step 1: Clone the Repository
+
 Open your terminal and clone the project:
+
 ```bash
 git clone https://github.com/parwiz-abdulhameed/kobio-erp.git
 cd kobio-erp
+```
+
+### Step 2: Navigate to the Project Directory
+
+Make sure you are in the main project directory, where the `docker-compose.yml` file is located.
+
+For example, on Windows PowerShell:
+
+```powershell
+cd C:\Users\Engin\Desktop\kobio-erp
+```
+
+### Step 3: Create the Environment File
+
+Create your `.env` file by copying the example configuration:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+### Step 4: Start Docker Containers
+
+Build and start all application services in the background:
+
+```powershell
+docker compose up --build -d
+```
+
+Wait approximately 1–2 minutes for the containers to start.
+
+### Step 5: Create the Database Tables (Important!)
+
+**This step is essential. Without running database migrations, the application will not work correctly.**
+
+Execute the following command to create and update the database tables:
+
+```powershell
+docker compose exec backend alembic upgrade head
+```
+
+If you see output similar to `Running upgrade ...`, the database migrations have been applied successfully.
+
+### Step 6: Create the First User
+
+Open the FastAPI Swagger documentation in your browser:
+
+**http://localhost:8000/docs**
+
+1. Find and expand `POST /api/v1/auth/register`.
+2. Click **Try it out**.
+3. Replace the request body with the following JSON:
+
+```json
+{
+  "email": "admin@kobio.dev",
+  "full_name": "Admin User",
+  "password": "SecurePass123!"
+}
+```
+
+4. Click **Execute**.
+
+If everything is successful, you should receive a **201 Created** response.
+
+### Step 7: Access Kobio ERP
+
+Open the application in your browser:
+
+**http://localhost:5173**
+
+Log in using the account you created:
+
+| Field | Value |
+|---|---|
+| Email | admin@kobio.dev |
+| Password | SecurePass123! |
+
+You can now start using Kobio ERP!
+
+---
+
+## 📂 Project Structure
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Developer
+
+**Parwiz Abdul Hameed**
+
+Computer Engineer | Full-Stack Developer
