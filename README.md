@@ -257,7 +257,7 @@ docker compose exec backend alembic upgrade head
 
 If you see output similar to `Running upgrade ...`, the database migrations have been applied successfully.
 
-### Step 6: Create the First User
+### Step 6: Create Your Account
 
 Open the FastAPI Swagger documentation in your browser:
 
@@ -265,19 +265,20 @@ Open the FastAPI Swagger documentation in your browser:
 
 1. Find and expand `POST /api/v1/auth/register`.
 2. Click **Try it out**.
-3. Replace the request body with the following JSON:
+3. Enter your own account details in the JSON request body:
 
 ```json
 {
-  "email": "admin@kobio.dev",
-  "full_name": "Admin User",
-  "password": "SecurePass123!"
+  "email": "your-email@example.com",
+  "full_name": "Your Name",
+  "password": "YourSecurePassword"
 }
 ```
 
-4. Click **Execute**.
+4. Replace the example values with your own email address, full name, and password.
+5. Click **Execute** to register your account.
 
-If everything is successful, you should receive a **201 Created** response.
+If registration is successful, you should receive a **201 Created** response.
 
 ### Step 7: Access Kobio ERP
 
@@ -285,12 +286,7 @@ Open the application in your browser:
 
 **http://localhost:5173**
 
-Log in using the account you created:
-
-| Field | Value |
-|---|---|
-| Email | admin@kobio.dev |
-| Password | SecurePass123! |
+Log in using the email address and password you created during registration.
 
 You can now start using Kobio ERP!
 
